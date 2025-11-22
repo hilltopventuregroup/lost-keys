@@ -1,0 +1,68 @@
+# Source files (only dist/ should be published)
+src/
+tests/
+*.test.ts
+*.spec.ts
+
+# Documentation (keep README.md)
+docs/
+CONTRIBUTING.md
+
+# Build and config files
+tsconfig.json
+jest.config.js
+.eslintrc.json
+.prettierrc
+
+# Coverage and test artifacts
+coverage/
+.nyc_output/
+*.lcov
+
+# Development dependencies
+node_modules/
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+tmp/
+temp/
+
+# Package lock files (let users generate their own)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Examples and samples
+examples/
+*.example
+
+# Misc
+.env
+.env.*
